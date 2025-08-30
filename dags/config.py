@@ -11,3 +11,5 @@ DB_CONFIG = {
     "port": int(os.getenv("DB_PORT", 5432)),
     "database": os.getenv("DB_NAME")
 }
+
+SERVICE_KEY_OPENDATA = os.getenv("SERVICE_KEY_OPENDATA")

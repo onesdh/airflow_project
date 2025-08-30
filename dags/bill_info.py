@@ -6,9 +6,9 @@ import xmltodict
 import pandas as pd
 import math
 from sqlalchemy import create_engine, text
-
+import config
 # 서비스키
-SERVICE_KEY = "ht161hVkstcQ2qC%2B2X060Ixh1VsmsLnKVQcx8zk38UuEdQTxBdpPihWQR6%2FUuWl3J2aNMpSI0%2BqvZbDT4GeRhA%3D%3D"
+SERVICE_KEY = config.SERVICE_KEY_OPENDATA
 
 # 파라미터
 start_ord = 21
